@@ -1,0 +1,6 @@
+{
+  "watch": ["server"],
+  "ext": "ts",
+  "ignore": ["dist", "node_modules",".git"],
+  "exec": "ts-node ./server/index.ts"
+}
